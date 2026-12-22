@@ -7,6 +7,7 @@ ENV CARGO_TARGET_DIR=/cargo-cache/target
 
 RUN apk add --no-cache \
     build-base \
+    cmake \
     pkgconf \
     patch
 
